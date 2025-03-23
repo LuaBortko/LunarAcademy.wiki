@@ -1,2 +1,3 @@
 Welcome to the LunarAcademy wiki!
-<img src="https://github.com/user-attachments/assets/6c199711-c275-45aa-9f21-82435c1bb41e" alt="lunar_logo" width="300">
+
+<img src="https://github.com/user-attachments/assets/9781795e-bea4-4a89-ae06-ed7d66185b1b" alt="lunar_logo" width="300">
